@@ -1,0 +1,8 @@
+build:
+  version: "1.0"
+
+courses:
+  message: "Добро пожаловать в локальные APIs, связанные с courses QA"
+  contactDetails:
+    name: "Example name"
+    email: "Example email"

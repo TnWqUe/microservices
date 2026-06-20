@@ -1,0 +1,8 @@
+build:
+  version: "3.0"
+
+accounts:
+  message: "Добро пожаловать в локальные APIs, связанные с accounts"
+  contactDetails:
+    name: "Example name"
+    email: "Example email"

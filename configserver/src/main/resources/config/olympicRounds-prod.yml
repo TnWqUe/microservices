@@ -1,0 +1,8 @@
+build:
+  version: "1.0"
+
+olympic-rounds:
+  message: "Добро пожаловать в локальные APIs, связанные с olympicRounds PROD"
+  contactDetails:
+    name: "Example name"
+    email: "Example email"

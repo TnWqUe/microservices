@@ -1,0 +1,8 @@
+build:
+  version: "2.0"
+
+courses:
+  message: "Добро пожаловать в локальные APIs, связанные с courses PROD"
+  contactDetails:
+    name: "Example name"
+    email: "Example email"
